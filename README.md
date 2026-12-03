@@ -1,0 +1,2 @@
+# Yum-Configuration-in-CentOS-Powerful-Package-Management-but-Requires-Precision-2025
+Yum Configuration is a term that is used for configuring the yum. In easy language, To install anything in our Centos Linux system we have to use yum and for that we have to install the yum.  Yum is the main software to install any other software and in the minimal installation yum has to be configured separately. In this post,
